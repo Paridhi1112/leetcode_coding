@@ -5,8 +5,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Paridhi1112/leetcode_coding/tree/master/0319-bulb-switcher) |
+| [3894-traffic-signal-color](https://github.com/Paridhi1112/leetcode_coding/tree/master/3894-traffic-signal-color) |
 ## Brainteaser
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Paridhi1112/leetcode_coding/tree/master/0319-bulb-switcher) |
+## String
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/Paridhi1112/leetcode_coding/tree/master/3894-traffic-signal-color) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/Paridhi1112/leetcode_coding/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
