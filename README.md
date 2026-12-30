@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Paridhi1112/leetcode_coding/tree/master/0042-trapping-rain-water) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Paridhi1112/leetcode_coding/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Hash Table
 |  |
@@ -31,4 +32,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Paridhi1112/leetcode_coding/tree/master/2053-kth-distinct-string-in-an-array) |
+## Two Pointers
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/Paridhi1112/leetcode_coding/tree/master/0042-trapping-rain-water) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/Paridhi1112/leetcode_coding/tree/master/0042-trapping-rain-water) |
+## Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/Paridhi1112/leetcode_coding/tree/master/0042-trapping-rain-water) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/Paridhi1112/leetcode_coding/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
